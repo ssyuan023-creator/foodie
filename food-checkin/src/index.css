@@ -1,0 +1,25 @@
+/* src/index.css */
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  
+  /* 强制设置网页背景色为米色，防止黑屏 */
+  background-color: #FFF8F0; 
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #FFF8F0; /* 双重保险 */
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #FFF8F0;
+  display: flex; /* 让内容能撑开 */
+  flex-direction: column;
+}
